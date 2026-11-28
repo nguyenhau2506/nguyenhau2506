@@ -10,6 +10,12 @@ Backend developer turned infrastructure engineer: I keep things simple, automate
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/h%E1%BA%ADu-nguy%E1%BB%85n-v%C4%83n-522a75257/)
 [![Email](https://img.shields.io/badge/Email-vanhau02qn%40gmail.com-0E1526?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vanhau02qn@gmail.com)
 
+<a href="https://nguyenhau2506.github.io" title="Open my portfolio">
+  <img src="assets/portfolio-preview.jpg" alt="Portfolio preview: click to open nguyenhau2506.github.io" width="100%">
+</a>
+
+<p align="center"><a href="https://nguyenhau2506.github.io"><b>→ Open the live portfolio</b></a> · bilingual VI/EN · interactive terminal inside</p>
+
 ## What I work on
 
 - **Production Kubernetes:** a 20+ pod cluster (API, queue-split workers, cron jobs, 3 frontends) with NGINX Ingress + SSL and HPA autoscaling
