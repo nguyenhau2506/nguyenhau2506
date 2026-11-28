@@ -33,6 +33,12 @@ Backend developer turned infrastructure engineer: I keep things simple, automate
 - 📈 **Observability:** Prometheus, Grafana and Loki; MySQL Galera
 - 🤖 **AI infrastructure:** self-hosted LLMs on vLLM with A6000 GPUs, MCP servers running on Kubernetes
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/terminal-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/terminal-light.svg">
+  <img alt="Terminal: kubectl get pods -n production shows every pod Running; cka --verify shows Certified Kubernetes Administrator ACTIVE" src="assets/terminal-light.svg" width="100%">
+</picture>
+
 ## 🧰 Tech stack
 
 <p align="center">
@@ -65,14 +71,6 @@ Backend developer turned infrastructure engineer: I keep things simple, automate
 | 2025 | **Senior Software Engineer**, terra (Vina Payroll Outsourcing): owned production infrastructure |
 | 2024 | **Software Engineer**, terra: Laravel & GraphQL backend, Docker |
 | 🎓 | B.Sc. Information Technology, University of Science, VNU-HCM |
-
-<br>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nguyenhau2506/nguyenhau2506/output/github-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/nguyenhau2506/nguyenhau2506/output/github-snake.svg">
-  <img alt="Contribution grid snake animation" src="https://raw.githubusercontent.com/nguyenhau2506/nguyenhau2506/output/github-snake.svg" width="100%">
-</picture>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=nguyenhau2506&color=2F6BFF&style=flat-square&label=Profile+views" alt="Profile views">
